@@ -26,10 +26,13 @@ All LLM calls go through src/utils/llm.py get_llm() factory.
 Never instantiate a model directly — always use get_llm().
 
 ## Current status
-Day 4 — Document loaders, text splitters, embeddings, ChromaDB
+Day 5 — Retrievers and RAG chains
 
 ## Key design principles
 - Model agnostic: swap any LLM with one line
 - Every component is independently testable
 - No paid APIs — all free data sources
 - Pipeline runs fully automated, no human in loop
+
+## Completed APIS components
+- src/ingestion/patch_notes_ingester.py (patch notes ingestion pipeline)

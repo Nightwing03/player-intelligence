@@ -1,0 +1,33 @@
+Marvel Rivals - Patch 1.3 Notes
+Released: January 15, 2025
+
+HERO BALANCE CHANGES
+
+Iron Fist
+- Primary attack damage increased from 45 to 52 per hit
+- Dragon's Touch ability cooldown reduced from 8s to 6s
+- Wall-running speed increased by 10%
+Developer note: Iron Fist was underperforming in high-rank play. These changes aim to make him more viable without making him oppressive at lower ranks.
+
+Luna Snow
+- Absolute Zero ultimate duration reduced from 6s to 4s
+- Healing output on Ice Arts reduced by 8%
+Developer note: Luna Snow's ultimate was providing too much crowd control in team fights. We're reducing its duration while keeping her healing identity intact.
+
+Storm
+- Omega Hurricane damage increased by 12%
+- Atmo-Blast projectile speed increased by 15%
+Developer note: Storm has been underutilized in competitive play. These buffs aim to make her ultimate more impactful.
+
+BUG FIXES
+- Fixed an issue where Iron Fist could clip through certain walls on the Yggsgard map
+- Fixed Luna Snow's Ice Arts not applying correctly when used during ultimate
+- Fixed Storm's Omega Hurricane sometimes failing to apply damage to stationary targets
+
+MAP UPDATES
+- Yggsgard: Fixed multiple collision issues near the central objective
+- Tokyo 2099: Adjusted spawn room exit timings to reduce spawn camping
+
+RANKED CHANGES
+- Adjusted MMR calculation to reduce rank decay for players in Grandmaster+
+- Fixed an issue where some players were placed in incorrect rank brackets after seasonal reset
