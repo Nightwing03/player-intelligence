@@ -26,7 +26,7 @@ All LLM calls go through src/utils/llm.py get_llm() factory.
 Never instantiate a model directly — always use get_llm().
 
 ## Current status
-Day 1 — LangChain fundamentals: chat models, prompt templates, output parsers
+Day 4 — Document loaders, text splitters, embeddings, ChromaDB
 
 ## Key design principles
 - Model agnostic: swap any LLM with one line

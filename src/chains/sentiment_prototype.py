@@ -1,7 +1,10 @@
 """
-Prototype of the signal extraction chain for APIS.
-This is the foundation of the Signal Extraction Agent.
-Day 2 update — switched from single invoke() loop to batch() processing.
+NOTE ON MEMORY:
+This pipeline is intentionally stateless — each Reddit post is 
+analyzed independently. We do NOT use RunnableWithMessageHistory 
+here because APIS is an automated batch pipeline, not a conversation.
+Memory concepts will only apply if a conversational Streamlit 
+interface is added later.
 """
 
 from src.utils.llm import get_llm
