@@ -26,7 +26,7 @@ All LLM calls go through src/utils/llm.py get_llm() factory.
 Never instantiate a model directly — always use get_llm().
 
 ## Current status
-Day 6 - Conversational RAG with Memory
+Day 7 — Rest and consolidation
 
 ## Key design principles
 - Model agnostic: swap any LLM with one line
@@ -37,3 +37,4 @@ Day 6 - Conversational RAG with Memory
 ## Completed APIS components
 - src/ingestion/patch_notes_ingester.py (patch notes ingestion pipeline)
 - src/ingestion/patch_rag_chain.py (patch notes RAG query chain)
+- src/chains/conversational_patch_chain.py (patch notes dev monitoring)
