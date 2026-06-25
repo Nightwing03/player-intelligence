@@ -26,7 +26,7 @@ All LLM calls go through src/utils/llm.py get_llm() factory.
 Never instantiate a model directly — always use get_llm().
 
 ## Current status
-Day 9 — LangGraph agents
+Day 10 — APIS build day 1: ingestion pipeline + signal extraction agent
 
 ## Key design principles
 - Model agnostic: swap any LLM with one line
@@ -41,3 +41,4 @@ Day 9 — LangGraph agents
 - src/ingestion/patch_rag_chain.py (patch notes RAG query chain)
 - src/chains/conversational_patch_chain.py (patch notes dev monitoring)
 - src/chains/day8_tools.py (APIS tool prototypes)
+- src/agents/day9_langgraph.py (APIS agent prototype)
