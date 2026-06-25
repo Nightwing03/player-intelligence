@@ -26,7 +26,7 @@ All LLM calls go through src/utils/llm.py get_llm() factory.
 Never instantiate a model directly — always use get_llm().
 
 ## Current status
-Day 7 — Rest and consolidation
+Day 9 — LangGraph agents
 
 ## Key design principles
 - Model agnostic: swap any LLM with one line
@@ -35,6 +35,9 @@ Day 7 — Rest and consolidation
 - Pipeline runs fully automated, no human in loop
 
 ## Completed APIS components
+- src/utils/llm.py
+- src/chains/sentiment_prototype.py
 - src/ingestion/patch_notes_ingester.py (patch notes ingestion pipeline)
 - src/ingestion/patch_rag_chain.py (patch notes RAG query chain)
 - src/chains/conversational_patch_chain.py (patch notes dev monitoring)
+- src/chains/day8_tools.py (APIS tool prototypes)
